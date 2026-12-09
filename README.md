@@ -1,4 +1,4 @@
-If you see this project and wants to help it grow or help with coding by commiting, i highly recommend you to read the entire CoN-NeX guide
+If you see this project and wants to help it grow or help with coding by commiting, i highly recommend you to [read the entire CoN-NeX guide]
 
 The guide includes:
 - Official how-to-make a VCX voicebank

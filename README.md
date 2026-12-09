@@ -10,6 +10,9 @@ The guide includes:
 
 Please report any errors in the guide, reclist, phonemizer and etc.
 
+It is better than VCCV?
+About creating UTAUS, yes, it is better because it takes wayy less time to record an VCX utau
+
 TYPE OF PACKAGES:
 NT(New Time) - versions that was made with help of people(such as by reporting bugs or commiting)
 OD(Old Days) - versions that was made to be tested, they are the prototypes for future packages

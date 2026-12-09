@@ -179,4 +179,3 @@ When downloading or setting up a **CoN-NeX VCX** package, use the following offi
 * `ConnexVcxPhonemizer.dll` — Compiled OpenUtau phonemizer plugin *(place inside `OpenUtau/Plugins/`)*
 * `ConnexVcxPhonemizer.cs` — Open-source C# phonemizer code
 * `ConnexVcxPhonemizer.csproj` — .NET build project file
-* `criar_banco_X.py` — Optional Python script to generate the synthetic generic test voicebank `"X"`
